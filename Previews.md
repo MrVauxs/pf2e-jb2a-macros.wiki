@@ -1,7 +1,6 @@
+### Rage
 
-https://user-images.githubusercontent.com/32039708/179334491-0ce49dee-1106-4173-857f-ca365395035d.mp4
-
-Free Version of the Rage Animation:
+![Rage](https://user-images.githubusercontent.com/32039708/186052379-0d45b42d-e994-480a-9747-786fc283bc6b.mp4)
 
 https://user-images.githubusercontent.com/32039708/179333855-3fb05dea-8733-43ea-a796-b9dad3f06eb7.mp4
 
@@ -25,6 +24,6 @@ https://user-images.githubusercontent.com/32039708/182643413-a136f8f6-4024-4c96-
 
 https://user-images.githubusercontent.com/32039708/182642845-160dd063-0efe-45b4-8de3-cee1bf3e8a0f.mp4
 
-Includes Sound!
+### Chain Lightning (Includes Sound!)
 
 https://user-images.githubusercontent.com/32039708/174186297-b19601c5-7d9a-48b6-8c31-dc6835c35808.mp4
