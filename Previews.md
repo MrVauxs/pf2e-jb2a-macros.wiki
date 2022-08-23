@@ -1,5 +1,6 @@
 ### [Rage](https://user-images.githubusercontent.com/32039708/186052379-0d45b42d-e994-480a-9747-786fc283bc6b.mp4)
 ### [Unleash Psyche](https://user-images.githubusercontent.com/32039708/184184742-befa2eea-f08f-4922-b5db-c6229cc2e9a2.mp4)
+### [Panache](https://user-images.githubusercontent.com/32039708/186054349-ee3e5ce3-2570-472d-8c9e-9e3ce2bc5510.mp4)
 ### [Drain Bonded Item](https://user-images.githubusercontent.com/32039708/184184929-45da8eee-0072-44ee-8e45-b65ee73c2de6.mp4)
 ### [Aeon Stones](https://user-images.githubusercontent.com/32039708/180655584-e7173e43-367f-49cf-8d83-a7c2b9b4d10c.mp4)
 ### [Dimension Door](https://user-images.githubusercontent.com/32039708/179329770-23b3bcde-9c99-4e21-b49b-66b512b1de8b.mp4)
@@ -8,3 +9,6 @@
 ### [PF2e Workbench Auras (Inspire Defense, Inspire Courage, Protective Ward)](https://user-images.githubusercontent.com/32039708/182643413-a136f8f6-4024-4c96-bdad-e57f6b50b847.mp4)
 ### ["On Hit/Miss" Animation](https://user-images.githubusercontent.com/32039708/182642845-160dd063-0efe-45b4-8de3-cee1bf3e8a0f.mp4)
 ### [Chain Lightning (Includes Sound!)](https://user-images.githubusercontent.com/32039708/174186297-b19601c5-7d9a-48b6-8c31-dc6835c35808.mp4)
+### [Scorching Ray](https://user-images.githubusercontent.com/32039708/186053804-723be0e7-b2c5-4132-bd94-d5823669aa1f.mp4)
+### [Lightning Bolt](https://user-images.githubusercontent.com/32039708/186053884-d83c7dbb-bf0e-44a1-89ba-752a777bab97.mp4)
+### [Illusory Disguise & Humanoid Form](https://user-images.githubusercontent.com/32039708/186054154-c3301cc0-f951-4d99-afc2-ab87a920b332.mp4)
