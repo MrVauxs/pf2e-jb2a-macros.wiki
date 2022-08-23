@@ -1,6 +1,6 @@
 The basics of installing and enabling modules overall can be found [here](https://foundryvtt.com/article/modules/). 
 
-Beyond that, this module is created to accompany the **PF2e Community Complete Autorec** file for [Automated Animations](https://github.com/otigon/automated-jb2a-animations), which can be downloaded by going to the [latest release](https://github.com/MrVauxs/pf2e-jb2a-macros/releases/latest).
+Beyond that, this module is created to accompany the **PF2e Community Complete Autorec** file for [Automated Animations](https://github.com/otigon/automated-jb2a-animations), which can be downloaded by going to the [latest release](https://github.com/MrVauxs/pf2e-jb2a-macros/releases/latest) and downloading the [autorec.json](https://github.com/MrVauxs/pf2e-jb2a-macros/releases/latest/download/autorec.json) file.
 
 Once downloaded, head over to the Automated Animations settings and Configure Automatic Recognition.
 ![image](https://user-images.githubusercontent.com/32039708/174436836-fab72b76-525e-40b9-8be2-d23c3b6d8ab8.png)
