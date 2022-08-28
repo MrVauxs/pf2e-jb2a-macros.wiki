@@ -14,3 +14,5 @@ Not available in embed form due to GitHub being GitHub.
 ### [Scorching Ray](https://user-images.githubusercontent.com/32039708/186053804-723be0e7-b2c5-4132-bd94-d5823669aa1f.mp4)
 ### [Lightning Bolt](https://user-images.githubusercontent.com/32039708/186053884-d83c7dbb-bf0e-44a1-89ba-752a777bab97.mp4)
 ### [Illusory Disguise & Humanoid Form](https://user-images.githubusercontent.com/32039708/186054154-c3301cc0-f951-4d99-afc2-ab87a920b332.mp4)
+### [Bombs](https://user-images.githubusercontent.com/32039708/187083441-28632a62-52fc-4598-ba72-0a88e95a1370.mp4)
+### [Animal Instinct Rage Attacks](https://user-images.githubusercontent.com/32039708/187083668-122d0249-f77f-45fa-b9bd-43112acd8c5f.mp4)
