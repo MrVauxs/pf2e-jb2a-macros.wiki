@@ -6,7 +6,7 @@ Not available in embed form due to GitHub being GitHub.
 ### [Drain Bonded Item](https://user-images.githubusercontent.com/32039708/184184929-45da8eee-0072-44ee-8e45-b65ee73c2de6.mp4)
 ### [Aeon Stones](https://user-images.githubusercontent.com/32039708/180655584-e7173e43-367f-49cf-8d83-a7c2b9b4d10c.mp4)
 ### [Dimension Door](https://user-images.githubusercontent.com/32039708/179329770-23b3bcde-9c99-4e21-b49b-66b512b1de8b.mp4)
-### [Step](https://user-images.githubusercontent.com/32039708/179329792-633aaaf8-12c2-41d6-8326-0f493036cdde.mp4)
+### [Abundant Step](https://user-images.githubusercontent.com/32039708/179329792-633aaaf8-12c2-41d6-8326-0f493036cdde.mp4)
 ### [Arcane Cascade](https://user-images.githubusercontent.com/32039708/182643247-0fe24b89-fec4-4706-be52-c967203a4934.webm)
 ### [PF2e Workbench Auras (Inspire Defense, Inspire Courage, Protective Ward)](https://user-images.githubusercontent.com/32039708/182643413-a136f8f6-4024-4c96-bdad-e57f6b50b847.mp4)
 ### ["On Hit/Miss" Animation](https://user-images.githubusercontent.com/32039708/182642845-160dd063-0efe-45b4-8de3-cee1bf3e8a0f.mp4)
