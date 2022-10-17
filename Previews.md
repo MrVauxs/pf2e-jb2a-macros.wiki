@@ -17,3 +17,7 @@ Not available in embed form due to GitHub being GitHub.
 ### [Bombs](https://user-images.githubusercontent.com/32039708/187083441-28632a62-52fc-4598-ba72-0a88e95a1370.mp4)
 ### [Animal Instinct Rage Attacks](https://user-images.githubusercontent.com/32039708/187083668-122d0249-f77f-45fa-b9bd-43112acd8c5f.mp4)
 ### [Color Spray](https://user-images.githubusercontent.com/32039708/190401800-dfc44a34-b297-45a1-b90b-20c8f6a363bb.mp4)
+### [Guidance and Rage Action](https://cdn.discordapp.com/attachments/1017771863369326634/1029422946290237550/chrome_hDM1TylUFC.mp4)
+### [Sneak Attack](https://cdn.discordapp.com/attachments/1017771863369326634/1029170633176793108/chrome_x2qdHRlWB7.mp4)
+### [Web](https://cdn.discordapp.com/attachments/1017784628943278080/1028422550344179783/Foundry_Virtual_Tabletop_DJH38thYwl.mp4)
+### [Darkness & Ki Rush](https://cdn.discordapp.com/attachments/1026871227358392473/1026871296782516277/Foundry_Virtual_Tabletop_szzjEufq8K.mp4)
