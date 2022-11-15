@@ -21,5 +21,6 @@ Not available in embed form due to GitHub being GitHub.
 ### [Sneak Attack](https://user-images.githubusercontent.com/32039708/196304981-69bf8bcc-df61-4c60-a6e2-8c32f207700c.mp4)
 ### [Web](https://user-images.githubusercontent.com/32039708/196304853-33f23d58-a530-4bae-9be0-779854ab0402.mp4)
 ### [Darkness & Ki Rush](https://user-images.githubusercontent.com/32039708/196304822-2c13a26a-31f8-41a6-9dfa-2143c148c150.mp4)
-### [Example of Kitsune's Change Shape](https://cdn.discordapp.com/attachments/1017784628943278080/1035337182707187842/chrome_g3ls97R0FE.mp4)
 ### [Brain Drain](https://cdn.discordapp.com/attachments/1017784628943278080/1035330245064142898/chrome_XdS21Rw6WW.mp4)
+### [Example of Kitsune's Change Shape](https://cdn.discordapp.com/attachments/1017784628943278080/1035337182707187842/chrome_g3ls97R0FE.mp4)
+### [Example of Above but better](https://user-images.githubusercontent.com/32039708/201987951-5df930ab-f3c0-4932-aaef-3faefbd7ac76.mp4)
