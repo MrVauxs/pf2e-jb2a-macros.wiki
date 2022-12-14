@@ -21,6 +21,6 @@ This is all the possible arguments you can put into the "Send Args" box in Autom
 ### Customizing Animations
 The below video is a good example of how you can customize your summoning animations.
 
-> https://cdn.discordapp.com/attachments/1017771863369326634/1046168571648163920/dMyFI4ms5Q.mp4
+> https://files.catbox.moe/ont60g.mp4
 
 In the end, all the steps can be read in the **Summoning Animation Template** downtime Action found in _PF2e Animations Actions_ compendium.
