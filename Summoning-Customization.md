@@ -16,7 +16,7 @@ This is all the possible arguments you can put into the "Send Args" box in Autom
 | random-creature | Randomly determines what will be summoned, selecting randomly from the filtered list by other arguments. Removes the option for the player to pick what they are going to summon.`*` The GM will still know what will get summoned in the Summoning Request notification. | `random-creature` |
 | random-amount | Randomly determines the amount of creatures that will be summoned. Removes the option for the player to pick how many things they are going to summon.`*` The GM will still know how many things will get summoned in the Summoning Request notification. | `random-amount-1-9` |
 
-`\*` If both `random-creature` and `random-amount` are added, the player only gets to choose where they are going to spawn the creature. The menu to choose what creature and/or how many of a creature they are spawning no longer appears. The player will be able to tell what will get summoned when selecting the location.
+`*` If both `random-creature` and `random-amount` are added, the player only gets to choose where they are going to spawn the creature. The menu to choose what creature and/or how many of a creature they are spawning no longer appears. The player will be able to tell what will get summoned when selecting the location.
 
 ### Customizing Animations
 The below video is a good example of how you can customize your summoning animations.
