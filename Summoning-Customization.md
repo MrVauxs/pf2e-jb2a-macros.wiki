@@ -1,4 +1,5 @@
-You can customize your summoning filters when using the Summon Anything macro. This allows you to modify existing animations to be more or less restrictive, as well as create summon animations for homebrew summoning spells or abilities.
+### Filtering Creatures
+You can customize what creatures you can summon by using arguments to filter the creature list when using the Summon Anything macro. This allows you to modify existing animations to be more or less restrictive, as well as create summon animations for homebrew summoning spells or abilities.
 
 This is all the possible arguments you can put into the "Send Args" box in Automated Animations.
 | Argument | Definition | Example |
@@ -16,3 +17,10 @@ This is all the possible arguments you can put into the "Send Args" box in Autom
 | random-amount | Randomly determines the amount of creatures that will be summoned. Removes the option for the player to pick how many things they are going to summon.`*` The GM will still know how many things will get summoned in the Summoning Request notification. | `random-amount-1-9` |
 
 `\*` If both `random-creature` and `random-amount` are added, the player only gets to choose where they are going to spawn the creature. The menu to choose what creature and/or how many of a creature they are spawning no longer appears. The player will be able to tell what will get summoned when selecting the location.
+
+### Customizing Animations
+The below video is a good example of how you can customize your summoning animations.
+
+> https://cdn.discordapp.com/attachments/1017771863369326634/1046168571648163920/dMyFI4ms5Q.mp4
+
+In the end, all the steps can be read in the **Summoning Animation Template** downtime Action found in _PF2e Animations Actions_ compendium.
