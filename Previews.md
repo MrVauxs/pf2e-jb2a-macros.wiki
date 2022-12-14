@@ -1,6 +1,7 @@
 Not available in embed form due to GitHub being GitHub.
 
 ### [How to Customize your Summons](https://user-images.githubusercontent.com/32039708/204114714-3899853f-c883-41f9-8e52-7ea18a46684c.mp4)
+### [Blacklisting](https://cdn.discordapp.com/attachments/1006806454700875816/1052648327042322482/2PMfMO2QpQ.mp4)
 ### [Rage](https://user-images.githubusercontent.com/32039708/186052379-0d45b42d-e994-480a-9747-786fc283bc6b.mp4)
 ### [Unleash Psyche](https://user-images.githubusercontent.com/32039708/184184742-befa2eea-f08f-4922-b5db-c6229cc2e9a2.mp4)
 ### [Panache](https://user-images.githubusercontent.com/32039708/186054349-ee3e5ce3-2570-472d-8c9e-9e3ce2bc5510.mp4)
@@ -25,3 +26,5 @@ Not available in embed form due to GitHub being GitHub.
 ### [Brain Drain](https://cdn.discordapp.com/attachments/1017784628943278080/1035330245064142898/chrome_XdS21Rw6WW.mp4)
 ### [Example of Kitsune's Change Shape](https://cdn.discordapp.com/attachments/1017784628943278080/1035337182707187842/chrome_g3ls97R0FE.mp4)
 ### [Example of the above but better](https://user-images.githubusercontent.com/32039708/201987951-5df930ab-f3c0-4932-aaef-3faefbd7ac76.mp4)
+### [Stumbling Stance](https://cdn.discordapp.com/attachments/1006806454700875816/1052337774461718668/chrome_vedeD6eAIX.mp4)
+### [Resist Energy - All Types](https://cdn.discordapp.com/attachments/1006806454700875816/1051101449062453258/chrome_fr6f9FnNN6.mp4)
