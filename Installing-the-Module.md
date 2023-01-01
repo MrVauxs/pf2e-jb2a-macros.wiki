@@ -1,7 +1,7 @@
 The basics of installing and enabling modules overall can be found [here](https://foundryvtt.com/article/modules/). 
 
 ## Automatic
-You can install and update the modules animations by going to PF2e Animation Macros settings and clicking "Update Menu" 
+You can install and update the modules animations by going to PF2e Animations settings and clicking "Update Menu" 
 ![image](https://user-images.githubusercontent.com/32039708/196046239-0b69810f-b0f4-462d-b547-b7fc1392d8ee.png)
 
 The resulting pop-up will tell you the effects that are going to be added, updated, or ignored.
