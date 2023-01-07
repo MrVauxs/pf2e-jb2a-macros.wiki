@@ -51,4 +51,4 @@ Hooks.on("pf2eAnimations.equipOrInvestItem", equipItem)
 ```
 
 You need to enable the macro every time you open Foundry, as Hooks get reset everytime you load the page.
-If you don't want to do that, look into modules such as [Hook Macros](https://github.com/ardittristan/HookMacros).
+If you don't want to do that, look into modules such as [Hook Macros](https://github.com/ardittristan/HookMacros) or similar.
