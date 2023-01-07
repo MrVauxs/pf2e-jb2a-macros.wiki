@@ -49,3 +49,6 @@ async function equipItem(status, data) {
 Hooks.on("pf2eAnimations.equipOrInvestItem", equipItem)
 // To disable the hook, replace the above "on" with "off" so it's "Hooks.off"
 ```
+
+You need to enable the macro every time you open Foundry, as Hooks get reset everytime you load the page.
+If you don't want to do that, look into modules such as [Hook Macros](https://github.com/ardittristan/HookMacros).
