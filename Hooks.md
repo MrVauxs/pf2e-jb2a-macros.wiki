@@ -15,9 +15,35 @@ As such, you can create for example: Sequencer animations that run whenever an i
 Here I will provide an example on how to do the former. You can copy paste this into a macro and then run it, to see that equipping any item will 
 
 ```js
+// "status" tells us in what state the item is in, such as "equipped", "invested", or simply false, which means neither.
+// "data" is the item data, letting us find the actor it belongs to, it's name, it's properties, etc.
+async function equipItem(status, data) {
+    
+    // Change this to 
+    const name = "Chain Mail"
 
-function equipItem() {
+    // Checking if:
+    // 1. the item is equipped
+    // 2. the item is the same name as written above
+    if (status === "equipped" && data.name === name) {
 
+        // Checking if a token exists that we can put the animation on. If there is no token available, we will exit early.
+        const token = data.actor.getActiveTokens()[0]
+        if (!token) return;
+
+        // The Animation Sequence
+        new Sequence()
+            .effect()
+                .file("jb2a.shield.01.complete.01.blue")
+                .attachTo(token)
+                .persist()
+                .scaleToObject(2)
+                .origin("shield")
+            .play()
+    } else {
+        // If the item is not equipped or invested, we will end the animation.
+        await Sequencer.EffectManager.endEffects({ origin: `shield`, object: token })
+    }
 }
 
 Hooks.on("pf2eAnimations.equipOrInvestItem", equipItem)
