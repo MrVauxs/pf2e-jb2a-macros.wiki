@@ -19,18 +19,18 @@ Here I will provide an example on how to do the former. You can copy paste this 
 // "data" is the item data, letting us find the actor it belongs to, it's name, it's properties, etc.
 async function equipItem(status, data) {
     
-    // Change this to 
+    // Here we are grabbing available tokens belonging to the actor who owns the item.
+    const token = data.actor.getActiveTokens()[0]
+    // ... And checking if a token exists that we can put the animation on. If there is no token available, we will exit early, doing nothing.
+    if (!token) return;
+
+    // Change this to whatever item you wish to animate.
     const name = "Chain Mail"
+    // ... And then checking if the item we got is the actual one we want to animate. If not, exit early, doing nothing.
+    if (data.name !== name) return;
 
-    // Checking if:
-    // 1. the item is equipped
-    // 2. the item is the same name as written above
-    if (status === "equipped" && data.name === name) {
-
-        // Checking if a token exists that we can put the animation on. If there is no token available, we will exit early.
-        const token = data.actor.getActiveTokens()[0]
-        if (!token) return;
-
+    // Here, we are checking if the item is equipped
+    if (status === "equipped") {
         // The Animation Sequence
         new Sequence()
             .effect()
