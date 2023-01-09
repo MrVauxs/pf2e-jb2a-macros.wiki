@@ -1,4 +1,4 @@
-PF2e x JB2A Macros inherited the special function of PF2e Workbench to play special effects on critical or not hits and misses.
+PF2e Animations inherited the special function of PF2e Workbench to play special effects on critical or not hits and misses.
 
 You can configure those animations in your Autorecognition Menu.
 
