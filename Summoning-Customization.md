@@ -2,6 +2,10 @@
 You can customize what creatures you can summon by using arguments to filter the creature list when using the Summon Anything macro. This allows you to modify existing animations to be more or less restrictive, as well as create summon animations for homebrew summoning spells or abilities.
 
 This is all the possible arguments you can put into the "Send Args" box in Automated Animations.
+
+![image](https://user-images.githubusercontent.com/32039708/212222843-667781f9-03cf-46d9-99fa-7f6b74c06092.png)
+
+
 | Argument | Definition | Example |
 | -------- | ---------- | ------- |
 | traits-or | Filters the creatures by traits (including size and alignment). A creature can adhere to just ONE of the listed traits. | `traits-or-undead-beast` |
