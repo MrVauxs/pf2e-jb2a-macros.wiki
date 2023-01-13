@@ -11,9 +11,11 @@ The resulting pop-up will tell you the effects that are going to be added, updat
 You can manually install the animations by downloading the autorecognition file for [Automated Animations](https://github.com/otigon/automated-jb2a-animations), by going to the [latest release](https://github.com/MrVauxs/pf2e-jb2a-macros/releases/latest) and downloading the [autorec.json](https://github.com/MrVauxs/pf2e-jb2a-macros/releases/latest/download/autorec.json) file.
 
 Once downloaded, head over to the Automated Animations settings and Configure Automatic Recognition.
+
 ![image](https://user-images.githubusercontent.com/32039708/196046321-13ee81c4-05d5-4a52-a1da-a1f33d43b25b.png)
 
 At the bottom of the menu, you have the **Menu Manager**, and upon clicking it, **Overwrite / Merge Menu**. This is where you input the file.
+
 ![image](https://user-images.githubusercontent.com/32039708/196046333-cd7dcff8-29f9-426b-bb2f-6d9753a38f06.png)
 
 ![image](https://user-images.githubusercontent.com/32039708/196046370-595ca871-c3b9-40f0-ac25-2ecdccde08b0.png)
