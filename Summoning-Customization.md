@@ -11,7 +11,7 @@ This is all the possible arguments you can put into the "Send Args" box in Autom
 | traits-or | Filters the creatures by traits (including size and alignment). A creature can adhere to just ONE of the listed traits. | `traits-or-undead-beast` |
 | traits-and | Filters the creatures by traits (including size and alignment). A creature MUST adhere to all of the listed traits. | `traits-and-lawful` |
 | uncommon | Allows for uncommon, rare, and unique selections, which by default are not allowed. _You can also enable this in module settings for all summoning menus._ | `uncommon` | 
-| summon-spell | Limits the level of the creature according to the level of the summoning spell, using the usual "Summon Animal" upcasting. | `summon-spell` |
+| summon-spell | Limits the level of the creature according to the level of the summoning spell, using the usual "[Summon Animal](https://pf2etools.com/spells.html#summon%20animal_crb)" upcasting. | `summon-spell` |
 | exact-level | Filters the creatures by an exact level. | `exact-level-5` |
 | level | Filters the creatures by a level range. First value filters for creatures of the same level or higher (`>=`), and the second value filters for creatures of the same level or lower (`<=`). Can act the same as exact-level. | `level-1-5`, `level--1--1` |
 | has-image | Filters the creatures by whether they have an image or not. Useful if you have the [Pathfinder Token Pack: Bestiaries](https://foundryvtt.com/packages/pf2e-tokens-bestiaries) module. _You can also enable this in module settings for all summoning menus._ | `has-image` |
