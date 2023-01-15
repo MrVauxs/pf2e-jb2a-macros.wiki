@@ -28,6 +28,6 @@ The below video is a good example of how you can customize your summoning animat
 
 > https://files.catbox.moe/ont60g.mp4
 
-**Please note that removing the Opacity 1 macro will cause the token to never become visible. Eithe replace it or don't remove it.**
+**Please note that removing the Opacity 1 macro will cause the token to never become visible. Either replace it or don't remove it.**
 
 In the end, all the steps can be read in the **Summoning Animation Template** downtime Action found in _PF2e Animations Actions_ compendium.
