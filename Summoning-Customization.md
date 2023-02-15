@@ -24,7 +24,7 @@ This is all the possible arguments you can put into the "Send Args" box in Autom
 `*` If both `random-creature` and `random-amount` are added, the player only gets to choose where they are going to spawn the creature. The menu to choose what creature and/or how many of a creature they are spawning no longer appears. The player will be able to tell what will get summoned when selecting the location.
 
 ### Customizing Animations
-The below video is a good example of how you can customize your summoning animations.
+The below video is a good example of how you can customize your summoning animations. You must be able to summon with the action you are trying to change the summoning animation of.
 
 > https://files.catbox.moe/ont60g.mp4
 
